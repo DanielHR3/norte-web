@@ -247,3 +247,13 @@ html,body{overflow-x:clip}
 #telefono{white-space:nowrap}
 /* Ajuste: en pantallas medianas el texto del hero no debe chocar con la imagen */
 @media(min-width:1001px) and (max-width:1320px){.hero-copy{padding-right:56px}.hero-intro{max-width:400px}}
+
+/* Ajustes de los auditores, 23-dic-2026 */
+.brand-dot{margin-left:.14em}
+.brand{min-height:44px}
+.service-top,.parallax-label,#phase,.form-heading{font-size:12px}
+.service-top *,.form-heading *{font-size:inherit}
+/* recorrido más corto hasta los servicios */
+.parallax-section{height:300svh}
+@media(max-width:860px){.parallax-section{height:250svh}}
+@media(prefers-reduced-motion:reduce){.parallax-section{height:auto!important}}
